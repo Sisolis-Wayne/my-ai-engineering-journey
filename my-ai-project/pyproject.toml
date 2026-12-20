@@ -1,0 +1,32 @@
+
+[project]
+name = "my-ai-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sisoliswayne", email = "mohammedakoredest@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scikit-learn>=1.10.0",
+]
+
+[project.optional-dependencies]
+torch = [
+    "torch>=2.16.0",
+]
+llm = [
+    "openai",
+    "anthropic",
+]
+
+[project.scripts]
+my-ai-project = "my_ai_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
